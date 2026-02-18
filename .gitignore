@@ -1,0 +1,58 @@
+# ============================================================
+# SECURITY - Never upload these to GitHub!
+# ============================================================
+
+# Your personal config with Telegram credentials
+config.json
+
+# Job history (personal data)
+seen_jobs.json
+
+# Logs
+logs.txt
+*.log
+
+# ============================================================
+# UNNECESSARY DOCS (local use only)
+# ============================================================
+CLOUD_SETUP_HE.md
+QUICK_START_HE.md
+RASPBERRY_PI_SETUP_HE.md
+SETUP_GUIDE_HE.md
+README_HE.md
+קרא_אותי_קודם.txt
+
+# Windows batch files (personal setup)
+*.bat
+RUN_ME.bat
+TEST_TELEGRAM.bat
+run_bot.bat
+test_bot.bat
+
+# ============================================================
+# SYSTEM FILES
+# ============================================================
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+
+# Windows files
+Thumbs.db
+Desktop.ini
+
+# macOS files
+.DS_Store
+
+# IDE files
+.vscode/
+.idea/
+*.swp
+
+# Virtual environments
+venv/
+env/
+.env
